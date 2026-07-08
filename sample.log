@@ -1,0 +1,8 @@
+2026-07-08 09:15:23 INFO 192.168.1.10 User logged in
+2026-07-08 09:16:45 ERROR 192.168.1.20 Database connection failed
+2026-07-08 09:17:10 WARNING 192.168.1.15 High memory usage
+2026-07-08 09:18:32 INFO 192.168.1.10 User opened dashboard
+2026-07-08 09:19:50 ERROR 192.168.1.20 Timeout while accessing database
+2026-07-08 09:20:15 INFO 192.168.1.30 User logged out
+2026-07-08 09:21:40 WARNING 192.168.1.15 Disk space is low
+2026-07-08 09:22:55 ERROR 192.168.1.20 Authentication failed
